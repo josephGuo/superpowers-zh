@@ -45,7 +45,7 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 <td width="25%">
   <a href="https://modelgo.ai/?utm_source=superpowers-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=superpowers-zh&amp;ad_group_id=readme">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jnMetaCode/superpowers-zh/main/assets/sponsors/modelgo-white.svg">
       <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="100%">
     </picture>
   </a>
@@ -90,6 +90,23 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 <td width="75%" valign="middle">
 
 感谢 [Cubence](https://cubence.com/signup?code=SCW29JP9) 对本项目的支持。Cubence 是一家致力为客户提供稳定、高效的 API 中转服务商。从 25 年 9 月运营至今，提供了 Claude Code、Codex、Gemini 等多种模型支持。🎁 **Cubence 为本开源项目的用户提供了特别的专属优惠码 `AGENCY`，通过[此链接](https://cubence.com/signup?code=SCW29JP9)注册的用户，首次购买即可享受 9 折优惠！**
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%">
+  <a href="https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&amp;ytag=geo_waituo_superpowers">
+    <img src="assets/sponsors/astraflow.png" alt="UCloud 星图" width="100%">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感谢 [星图 AstraFlow](https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_superpowers) 赞助本项目！星图 AstraFlow 由 UCloud 上市公司出品，聚合 MiniMax-H3、Seedance-2.5 等主流视频生成模型，文案生成与视频生成一个平台全搞定，省去多端注册、多处对接。支持 DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3、GPT-6、Claude 等 200+ 主流大模型，新模型上线当天即可接入。按按键等级，调用明细全程可查，费用透明可控。🎁新用户通过专属链接注册，即可领取 25 元算力金，开箱即用！
+
+**企业接入｜**完成企业认证后，若有前端接入需求，可联系平台咨询具体事项。
 
 </td>
 </tr>
